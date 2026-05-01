@@ -12,3 +12,13 @@ docs/
 
 # Dotenv file
 .env
+
+# Note file
+NODE.md
+
+# Coverage file
+coverage.txt
+
+# IDE files
+robot_hex.txt
+robot.svg
